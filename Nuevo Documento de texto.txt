@@ -1,0 +1,64 @@
+Microsoft Windows [Versión 10.0.26200.7309]
+(c) Microsoft Corporation. Todos los derechos reservados.
+
+C:\Users\USUARIO>cd C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion>dir
+ El volumen de la unidad C no tiene etiqueta.
+ El número de serie del volumen es: B8C7-579B
+
+ Directorio de C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion
+
+06/12/2025  06:32 p. m.    <DIR>          .
+04/12/2025  09:23 a. m.    <DIR>          ..
+05/12/2025  12:06 p. m.    <DIR>          Tarea 1
+05/12/2025  12:09 p. m.             2 961 Tarea 1.zip
+10/12/2025  08:01 a. m.    <DIR>          Tarea 2
+               1 archivos          2 961 bytes
+               4 dirs  24 782 757 888 bytes libres
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion>cd Tarea 2
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git init
+Initialized empty Git repository in C:/Users/USUARIO/OneDrive - Universidad Nacional de Colombia/U_distri/Programacion/Tarea 2/.git/
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git add .
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git commit -m "COntiene los codigos de los ejercicios de tarea"
+[master (root-commit) cbfa964] COntiene los codigos de los ejercicios de tarea
+ 8 files changed, 286 insertions(+)
+ create mode 100644 MCD.psc
+ create mode 100644 MCM.psc
+ create mode 100644 SumaNPares.java
+ create mode 100644 adivina_numero.psc
+ create mode 100644 dado.psc
+ create mode 100644 escalera_estrellas.psc
+ create mode 100644 fecha_actual.psc
+ create mode 100644 suma_n_pares.psc
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git branch -M main
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git remote add origin https://github.com/lizethcgarzon95/CarpetaSIG.git
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git push -u origin main
+remote: Invalid username or token. Password authentication is not supported for Git operations.
+fatal: Authentication failed for 'https://github.com/lizethcgarzon95/CarpetaSIG.git/'
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git remote add origin https://github.com/lizethcgarzon95/CarpetaSIG.git
+error: remote origin already exists.
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git branch -M main
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git remote add origin https://github.com/lgarzonv/Programacion_SIG.git
+error: remote origin already exists.
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git push -u origin main
+info: please complete authentication in your browser...
+remote: Permission to lizethcgarzon95/CarpetaSIG.git denied to lgarzonv.
+fatal: unable to access 'https://github.com/lizethcgarzon95/CarpetaSIG.git/': The requested URL returned error: 403
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>git push -u origin main
+remote: Permission to lizethcgarzon95/CarpetaSIG.git denied to lgarzonv.
+fatal: unable to access 'https://github.com/lizethcgarzon95/CarpetaSIG.git/': The requested URL returned error: 403
+
+C:\Users\USUARIO\OneDrive - Universidad Nacional de Colombia\U_distri\Programacion\Tarea 2>
